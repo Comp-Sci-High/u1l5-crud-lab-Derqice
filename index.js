@@ -1,17 +1,19 @@
 // ARRAY SECTION
 // Task 1: Create an empty array called playlist
-
+let playlist=[]
 
 // Task 2: Push 3 songs to the playlist array
-
+playlist.push("Wake up in the sky")
+playlist.push("You my Everything")
+playlist.push("Rich Baby Daddy")
 
 // Task 3: Update the value of the last element to be "Test"
-
+playlist.push("Test")
 
 // Task 4: Delete the "Test" element 
-
+ playlist.pop()
 // Console log the array
-
+console.log(playlist)
 
 // Commit your changes with an appropriate message.
 // ----------------------------------
