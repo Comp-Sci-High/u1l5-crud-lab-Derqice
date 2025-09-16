@@ -1,4 +1,7 @@
 // ARRAY SECTION
+        import promptSync from 'prompt-sync';
+        const prompt = promptSync();
+
 // Task 1: Create an empty array called playlist
 let playlist=[]
 
@@ -55,13 +58,26 @@ console.log(album)
 // ----------------------------------
 // EXTRA CREDIT
 // Use prompt-sync to prompt the user to enter the title, artist, and duration
+let title = prompt('Enter Title: ');
+let artist = prompt('Enter Artist: ');
+let duration = prompt('Enter Duration: ');
 
 // Use the user info to create a new song object
-
+let song2={
+    title:"",
+    artist:"",
+    duration: 0,
+}
+song2.title=title
+song2.artist=artist
+song2.duration=duration
 // Add it to the songs array in your album object
-
+album.songs.push(song2)
 // Print out the album information with the following formatting
 // "Album: [name] ([year])"
-
+console.log("Album: "+album.name+" ("+album.year+")")
 // Loop through the songs array in the album object and print out the song information with the following formatting
 // "Song [index]: [title] ([duration])"
+for(let i=0;i<album.songs.length ;i++){
+    console.log("Song "+i+": "+album.songs[i].title+" ("+album.songs[i].duration+")")
+}
